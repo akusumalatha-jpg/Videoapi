@@ -1,0 +1,6 @@
+{
+  "name": "AI Image & Video Generator",
+  "description": "High-quality AI text-to-image and image-to-video generator utilizing Stable Diffusion, Runway, and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
