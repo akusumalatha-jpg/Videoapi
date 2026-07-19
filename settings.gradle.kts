@@ -25,3 +25,5 @@ dependencyResolutionManagement {
 rootProject.name = "AI Image & Video Generator"
 
 include(":app")
+include(":web-apk")
+
